@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b13">
+  <meta name="description" content="Priyanshu Shaw — AI Developer & Web Developer building intelligent AI experiences and modern web solutions.">
+  <title>Priyanshu Shaw | AI Developer & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="loader-mark"><span>PS</span></div>
+    <div class="loader-line"><i></i></div>
+    <p>INITIALIZING PORTFOLIO <b id="load-count">00</b></p>
+  </div>
+  <div class="noise"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Priyanshu Shaw home"><span class="brand-icon">P<span>.</span></span><span>PRIYANSHU<span class="brand-muted">/SHAW</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO JOB OPPORTUNITIES <span class="eyebrow-line"></span> KOLKATA, INDIA</div>
+        <h1>Building <span class="gradient-text">intelligent</span><br>digital experiences<span class="cyan">.</span></h1>
+        <p class="hero-sub">I'm <strong>Priyanshu Shaw</strong> — an AI Developer &amp; Web Developer exploring the intersection of artificial intelligence, automation, and the web.</p>
+        <p class="tagline">Building Intelligent AI Experiences &amp; Modern Web Solutions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn btn-ghost" href="assets/Priyanshu_Shaw_Resume.pdf" download>Download resume <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span><i>01</i> AI &amp; AUTOMATION</span><span><i>02</i> WEB DEVELOPMENT</span><span><i>03</i> CONTINUOUS LEARNING</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-grid"></div>
+        <div class="orb-stage">
+          <div class="orb-halo halo-one"></div><div class="orb-halo halo-two"></div>
+          <div class="orb-ring ring-a"></div><div class="orb-ring ring-b"></div><div class="orb-ring ring-c"></div>
+          <canvas id="orb-canvas" aria-label="Animated cyan holographic orb"></canvas>
+          <div class="orb-core"></div>
+          <div class="orbit-label label-top">NEURAL / CORE <b>ACTIVE</b></div>
+          <div class="orbit-label label-bottom">AI SYSTEMS <b>ONLINE</b></div>
+          <span class="orb-cross cross-one">+</span><span class="orb-cross cross-two">+</span>
+        </div>
+        <div class="floating-card card-code"><span class="mini-icon">&lt;/&gt;</span><div><small>BUILD MODE</small><b>Always learning</b></div><span class="pulse-mini"></span></div>
+        <div class="floating-card card-ai"><span class="mini-icon">✳</span><div><small>FOCUS AREA</small><b>Applied AI</b></div></div>
+        <div class="visual-index">FIG 01 <span>—</span> DIGITAL MINDSPACE</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">01 / ABOUT</span><span class="section-note">A little about me</span></div>
+        <div class="about-grid">
+          <div class="about-title reveal"><h2>Curious by nature.<br><span class="muted">Builder by choice.</span></h2></div>
+          <div class="about-body reveal"><p class="lead">I’m a self-taught developer from Kolkata, India, currently pursuing a B.Sc. General degree at Sarsuna College.</p><p>I enjoy learning by building — from AI-powered assistants and automation tools to web experiences. I’m at the beginning of my professional journey, focused on strengthening fundamentals, experimenting with new ideas, and turning concepts into working projects.</p><div class="about-facts"><div><b>01</b><span>AI &amp; LLM INTEGRATION</span></div><div><b>02</b><span>WEB &amp; APP PROJECTS</span></div><div><b>03</b><span>HANDS-ON LEARNING</span></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">02 / TOOLKIT</span><span class="section-note">Technologies I work with</span></div>
+        <h2 class="section-title reveal">My <span class="gradient-text">technical stack</span></h2>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-number">01</div><h3>Frontend</h3><p>Building the interface and experience.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="skill-card reveal"><div class="skill-number">02</div><h3>Backend &amp; Programming</h3><p>Logic, APIs, and application foundations.</p><div class="chips"><span>Python</span><span>Node.js</span><span>Java</span></div></article>
+          <article class="skill-card reveal"><div class="skill-number">03</div><h3>AI &amp; Automation</h3><p>Exploring intelligent systems and LLM workflows.</p><div class="chips"><span>OpenRouter API</span><span>AI Agents</span><span>Prompt Engineering</span><span>RAG</span></div></article>
+          <article class="skill-card reveal"><div class="skill-number">04</div><h3>Tools &amp; Platforms</h3><p>My everyday development environment.</p><div class="chips"><span>GitHub</span><span>Termux</span><span>Linux</span><span>Docker</span><span>Replit</span><span>AIDE</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">03 / SELECTED WORK</span><a class="section-note link-arrow" href="https://github.com/hackersarmy2008-star?tab=repositories" target="_blank" rel="noreferrer">All GitHub repositories ↗</a></div>
+        <div class="projects-intro reveal"><h2 class="section-title">Ideas turned into<br><span class="gradient-text">experiments.</span></h2><p>Some things I’ve been exploring and building. Repository links are matched from my public GitHub profile when available.</p></div>
+        <div class="project-grid" id="featured-projects">
+          <article class="project-card"><div class="project-top"><span>01 / AI ASSISTANT</span><span>↗</span></div><h3>EDITH AI</h3><p>A personal AI assistant concept focused on voice interaction, useful device actions, and conversational intelligence.</p><div class="project-tags"><span>AI</span><span>Automation</span><span>Assistant</span></div><a class="project-link" href="https://github.com/hackersarmy2008-star?tab=repositories" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
+          <article class="project-card"><div class="project-top"><span>02 / EDTECH</span><span>↗</span></div><h3>EduTwin AI</h3><p>An adaptive AI learning platform concept designed to support personalized learning experiences.</p><div class="project-tags"><span>AI</span><span>Education</span><span>Learning</span></div><a class="project-link" href="https://github.com/hackersarmy2008-star?tab=repositories" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
+          <article class="project-card"><div class="project-top"><span>03 / VIDEO AI</span><span>↗</span></div><h3>AI Viral Clipper</h3><p>An AI-assisted video clipping project exploring transcription and short-form content workflows.</p><div class="project-tags"><span>Python</span><span>AI</span><span>Video</span></div><a class="project-link" href="https://github.com/hackersarmy2008-star?tab=repositories" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
+          <article class="project-card"><div class="project-top"><span>04 / SALES AUTOMATION</span><span>↗</span></div><h3>NEXUS WhatsApp AI</h3><p>A WhatsApp-focused AI sales assistant concept for handling website-development enquiries.</p><div class="project-tags"><span>AI Agents</span><span>Automation</span><span>Messaging</span></div><a class="project-link" href="https://github.com/hackersarmy2008-star?tab=repositories" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
+          <article class="project-card"><div class="project-top"><span>05 / AI ASSISTANT</span><span>↗</span></div><h3>NEXUS AI Assistant</h3><p>A modular assistant project exploring AI responses, memory, voice workflows, and device automation.</p><div class="project-tags"><span>Java</span><span>AI</span><span>Android</span></div><a class="project-link" href="https://github.com/hackersarmy2008-star?tab=repositories" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
+        </div>
+        <div class="github-panel reveal"><div><span class="section-kicker">LIVE FROM GITHUB</span><h3>More from my workspace</h3><p id="github-status">Loading public repositories…</p></div><div class="github-stats"><div><b id="repo-count">—</b><span>PUBLIC REPOS</span></div><a class="btn btn-ghost" href="https://github.com/hackersarmy2008-star" target="_blank" rel="noreferrer">Visit GitHub ↗</a></div></div>
+        <div class="repo-list" id="repo-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">04 / JOURNEY</span><span class="section-note">Learning in progress</span></div>
+        <div class="journey-grid">
+          <div class="reveal"><h2 class="section-title">The next chapter<br><span class="gradient-text">is being built.</span></h2><p class="journey-copy">I’m currently strengthening my development fundamentals while studying and building practical projects. I’m open to entry-level opportunities where I can learn, contribute, and grow with a team.</p><a class="text-link" href="#contact">Start a conversation ↗</a></div>
+          <div class="timeline reveal"><div class="timeline-item"><span class="timeline-dot"></span><small>EDUCATION / CURRENT</small><h3>B.Sc. General</h3><p>Sarsuna College · Currently studying</p></div><div class="timeline-item"><span class="timeline-dot"></span><small>DEVELOPMENT / ONGOING</small><h3>Self-taught Developer</h3><p>Learning through hands-on experiments across AI, web development, and automation.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-wrap">
+        <div class="section-head reveal"><span class="section-kicker">05 / CONTACT</span><span class="section-note">Have an opportunity?</span></div>
+        <div class="contact-main reveal"><p class="eyebrow"><span class="status-dot"></span> OPEN TO JOB OPPORTUNITIES</p><h2>Let's build<br><span class="gradient-text">something meaningful.</span></h2><p class="contact-desc">Have a role, collaboration, or project in mind? I’d be glad to hear from you.</p><div class="contact-actions"><a class="btn btn-primary" href="mailto:priyanshushaw586@gmail.com">Email me <span>↗</span></a><a class="btn btn-ghost" href="https://wa.me/916289478376" target="_blank" rel="noreferrer">WhatsApp <span>↗</span></a></div></div>
+        <div class="contact-footer"><a href="mailto:priyanshushaw586@gmail.com">priyanshushaw586@gmail.com</a><div class="social-links"><a href="https://github.com/hackersarmy2008-star" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://wa.me/916289478376" target="_blank" rel="noreferrer">WhatsApp ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><span>© <span id="year"></span> PRIYANSHU SHAW</span><span>DESIGNED TO KEEP EVOLVING <b>✳</b></span><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
